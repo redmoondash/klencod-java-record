@@ -10,7 +10,7 @@
         android:allowBackup="true"
         android:label="PUBG Clipper"
         android:supportsRtl="true"
-        android:theme="@style/Theme.AppCompat.DayNight.DarkActionBar">
+        android:theme="@android:style/Theme.Material.Light.DarkActionBar">
 
         <activity
             android:name=".MainActivity"
@@ -25,5 +25,6 @@
             android:name=".RecordService"
             android:exported="false"
             android:foregroundServiceType="mediaProjection" />
+
     </application>
 </manifest>
